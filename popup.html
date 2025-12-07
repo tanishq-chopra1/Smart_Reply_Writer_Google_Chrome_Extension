@@ -1,0 +1,44 @@
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Smart Reply Writer</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="popup-header">
+        <img class="popup-logo" src="logo.png" alt="Smart Reply Writer logo" />
+        <div class="popup-titles">
+          <div class="popup-title">Smart Reply Writer</div>
+          <div class="popup-subtitle">for Mail &amp; Messaging</div>
+        </div>
+      </div>
+      <label> Tone
+        <select id="tone">
+          <option>Formal</option>
+          <option>Friendly</option>
+          <option>Concise</option>
+          <option>Enthusiastic</option>
+          <option>Assertive</option>
+        </select>
+      </label>
+      <label> Length
+        <select id="length">
+          <option value="short" selected>Short</option>
+          <option value="medium">Medium</option>
+          <option value="long">Long</option>
+        </select>
+      </label>
+      <textarea id="message" rows="8" placeholder="Message content or paste the message (or use the context menu)…"></textarea>
+      <button id="generate">Generate 3 Replies</button>
+      <div id="status"></div>
+      <div id="results"></div>
+      <div class="foot"><a href="options.html" target="_blank">Set API Key</a></div>
+    </div>
+    <script src="util/promptTemplates.js"></script>
+    <script src="util/safety.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

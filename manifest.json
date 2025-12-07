@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Reply Writer for Gmail & LinkedIn (SRW-GL)",
+  "version": "1.0.0",
+  "description": "Generate 3 context-aware reply options with selectable tone for Gmail and LinkedIn.",
+  "icons": {
+    "16": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://www.linkedin.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["colored-logo.png", "icon128.png", "transparent-logo.png", "logo.png"],
+      "matches": ["https://mail.google.com/*", "https://www.linkedin.com/*"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Smart Reply Writer",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://www.linkedin.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
