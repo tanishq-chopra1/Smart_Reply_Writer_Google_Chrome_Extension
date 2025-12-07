@@ -93,7 +93,7 @@ A Chrome extension that generates smart reply suggestions using Google's Gemini 
 
 ## Technical Details
 
-- **API**: Google Gemini 1.5 Flash
+- **API**: Google Gemini 2.0 Flash
 - **Platforms**: Gmail, LinkedIn
 - **Browser**: Chrome, Edge (any Chromium-based browser)
 - **Manifest Version**: 3
